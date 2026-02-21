@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McDonald's - Proyecto Web 1</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo McDonald's">
+        </div>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Me Encanta</h1>
+    <p>Las mejores hamburguesas del mundo.</p>
+    <a href="#menu" class="btn-cta">Ver Menú</a>
+</section>
+
+<section id="menu" class="menu-section">
+    <h2 class="titulo-seccion">Nuestros Favoritos</h2>
+
+    <div class="grid-menu">
+
+        <article class="tarjeta-producto">
+            <img src="images/bigmac.jpg" alt="Big Mac">
+            <div class="contenido-tarjeta">
+                <h3>Big Mac</h3>
+                <span class="precio">Q38.00</span>
+                <a href="#" class="btn-ordenar">Ordenar</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-producto">
+            <img src="images/mcnuggets.jpg" alt="McNuggets">
+            <div class="contenido-tarjeta">
+                <h3>McNuggets 10 Pzas</h3>
+                <span class="precio">Q42.00</span>
+                <a href="#" class="btn-ordenar">Ordenar</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-producto">
+            <img src="images/papas.jpg" alt="Papas Fritas">
+            <div class="contenido-tarjeta">
+                <h3>Papas Fritas</h3>
+                <span class="precio">Q22.00</span>
+                <a href="#" class="btn-ordenar">Ordenar</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-producto">
+            <img src="images/mcflurry.jpg" alt="McFlurry Oreo">
+            <div class="contenido-tarjeta">
+                <h3>McFlurry Oreo</h3>
+                <span class="precio">Q24.00</span>
+                <a href="#" class="btn-ordenar">Ordenar</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section id="nosotros" class="about-section">
+    <div class="contenedor-about">
+        <div class="about-texto">
+            <h2>Sobre Nosotros</h2>
+            <p>En McDonald's, nos dedicamos a servir comida de calidad y proporcionar momentos deliciosos.</p>
+            <p>Nuestro compromiso es ofrecer ingredientes frescos, servicio rápido y un ambiente acogedor.</p>
+        </div>
+
+        <div class="about-imagen">
+            <img src="images/foto1.jpeg" alt="En McDonald's">
+            <img src="images/foto2.jpeg" alt="Compartiendo en McDonald's">
+        </div>
+    </div>
+</section>
+
+<footer id="contacto">
+    <p>&copy; 2026 Oscar Méndez. Proyecto de Progra Web 1.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
